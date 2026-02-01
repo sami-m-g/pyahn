@@ -26,7 +26,7 @@ setup(
     ),
     install_requires=[
         "ellipsis==3.0.2",
-        "geopandas==0.9.0",
+        "geopandas==1.1.2",
         "matplotlib==3.6.2",
         "pandas==1.5.0"
     ],
