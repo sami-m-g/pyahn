@@ -33,7 +33,7 @@ setup(
     tests_require=[
         "coverage==6.5.0",
         "pandas==1.5.0",
-        "pytest==7.1.3"
+        "pytest==9.0.3"
     ],
     entry_points={
         "console_scripts": [
